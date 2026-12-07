@@ -1,0 +1,35 @@
+Student Performance Analyzer
+
+Language: Python 3.10+
+Frontend: Streamlit
+Data Analysis: Pandas, NumPy
+Visualization: Plotly
+Machine Learning: Scikit-learn
+
+Software features
+- Import CSV or Excel student datasets.
+- Analyze average scores, pass rates, attendance, and grades.
+- Compare performance across classes and subjects.
+- Identify students who may benefit from academic support using configurable thresholds.
+- Visualize score distributions and attendance relationships.
+- Analyze correlations between study hours and exam scores.
+- Train an optional machine-learning model to predict scores.
+- Filter student records by class, subject, and performance.
+- Export student summaries and analysis reports.
+- Run locally without a paid API.
+
+
+How to install and run
+Step 1: Download and extract the ZIP file.
+Step 2: Open the extracted folder in VS Code or a terminal.
+Step 3: Install the required libraries:
+Bash
+python -m pip install -r requirements.txt
+
+Step 4: Launch the application:
+Bash 
+python -m streamlit run app.py
+
+Step 5: Open http://localhost:8501 in your browser.
+Step 6: Upload a CSV/Excel file or use the built-in synthetic dataset.
+Step 7: Explore the Overview, Subjects, Students, Predictive Model, and Export sections.
